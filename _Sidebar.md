@@ -1,4 +1,4 @@
-# [Home](https://github.com/yenjoy/PatientPrivacy/wiki)
+# [Home](https://github.com/yenjoy/PatientPrivacy/wiki/PatientPrivacy-Wiki)
 [Log](https://github.com/yenjoy/PatientPrivacy/wiki/Developer's-Log)
 ### Design Cycles
 * [Design Cycle 1](https://github.com/yenjoy/PatientPrivacy/wiki/Patient-Privacy-v1.0)
